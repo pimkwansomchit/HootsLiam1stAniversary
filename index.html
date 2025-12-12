@@ -1,0 +1,610 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hoots Liam — 1 Year Anniversary</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+<style>
+    /* Gradient background animation */
+    body {
+        background: linear-gradient(120deg, #fdf8ff, #fff0f8);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        font-family: "Courier New", monospace;
+        color: #4d2d52;
+        text-align: center;
+        padding-top: 80px;
+        overflow-x: hidden;
+    }
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .hidden { display: none; }
+
+    button {
+        padding: 12px 28px;
+        border: none;
+        border-radius: 14px;
+        font-size: 16px;
+        cursor: pointer;
+        color: white;
+        transition: transform 0.1s;
+        margin-top: 20px;
+    }
+    button:hover { transform: scale(1.05); }
+
+    #start-btn, #continue-btn, #hidden-btn { background: #ffb7d5; }
+
+    #terminal {
+        width: 85%;
+        max-width: 600px;
+        margin: 20px auto;
+        background: #fff3fa;
+        border-radius: 16px;
+        padding: 25px;
+        text-align: left;
+        min-height: 180px;
+        white-space: pre-wrap;
+        line-height: 1.4em;
+        border: 2px solid #ffcbe6;
+        position: relative;
+    }
+
+    /* Terminal blinking cursor */
+    #terminal::after {
+        content: "|";
+        animation: blink 1s infinite;
+        display: inline-block;
+        margin-left: 2px;
+    }
+    @keyframes blink {
+        0%,50%,100% {opacity:1;}
+        25%,75% {opacity:0;}
+    }
+
+    #hidden-message {
+        font-family: 'Kanit', sans-serif;
+        background: #fff6fb;
+        border-radius: 16px;
+        padding: 30px;
+        margin: 30px auto;
+        max-width: 600px;
+        color: #4d2d52;
+        position: relative;
+    }
+    #hidden-message h1 { color: #ff8ecf; font-size: 28px; }
+    #hidden-message p { font-size: 18px; line-height: 1.6em; }
+
+    .paw, .heart {
+        position: absolute;
+        font-size: 24px;
+        opacity: 0.3;
+        animation: floatUp 5s infinite;
+        pointer-events: none;
+    }
+    @keyframes floatUp {
+        from { transform: translateY(0); opacity: 0.4; }
+        to { transform: translateY(-180px); opacity: 0; }
+    }
+    
+    .stats-container {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 30px auto;
+        max-width: 700px;
+    }
+    
+    .stat-card {
+        background: linear-gradient(135deg, #fff 0%, #ffe8f5 100%);
+        border: 2px solid #ffcbe6;
+        border-radius: 16px;
+        padding: 20px;
+        min-width: 150px;
+        box-shadow: 0 4px 15px rgba(255, 182, 213, 0.2);
+        transition: transform 0.3s ease;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(255, 182, 213, 0.3);
+    }
+    
+    .stat-card .number {
+        font-size: 32px;
+        font-weight: bold;
+        color: #ff8ecf;
+        font-family: 'Kanit', sans-serif;
+    }
+    
+    .stat-card .label {
+        font-size: 14px;
+        color: #4d2d52;
+        margin-top: 5px;
+    }
+</style>
+</head>
+<body>
+
+<h1 id="splash">♡ Celebrating 1 Year of Hoots Liam ♡<br>loading…</h1>
+
+<button id="start-btn">Press to Reveal 💗</button>
+
+<div id="terminal" class="hidden"></div>
+
+<button id="continue-btn" class="hidden">💗 Continue 💗</button>
+
+<div id="stats-section" class="hidden">
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="number">365</div>
+            <div class="label">Days Since We Met</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">∞</div>
+            <div class="label">Smiles Created</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">100%</div>
+            <div class="label">Good Boy</div>
+        </div>
+    </div>
+</div>
+
+<button id="hidden-btn" class="hidden">💗 Continue to Secret Message 💗</button>
+
+<div id="hidden-message" class="hidden">
+    <h1>💗 จดหมายถึงเด็กหลังจอ 💗</h1>
+    <p>
+        ขอบคุณที่ appreciate การมีอยู่ของคนดูขนาดนี้นะ<br>
+        ในวันที่เหนื่อย ยังคงเปิดดูสตรีมเราแล้วเอนจอยได้เสมอ<br>
+        แค่เราเป็นตัวเองอย่างในตอนนี้ ทุกคนตรงนี้อยู่เพราะมายเซทเราอยู่แล้ว<br>
+        ในวันที่เหนื่อยก็แค่พักนะ ยังมีคำอวยพร ความหวังดีจากคนตรงนี้ให้ตลอด<br>
+        สตรีมเมอร์คนโปรดไม่ใช่ใครก็ได้ แต่เราเป็นอยู่นะ :)<br><br>
+        ถ้าเราไม่ใช่สตรีมเมอร์ นี่ไม่ใช่คนดูแล้วเราจะเจอกันได้ไง<br>
+        เพราะงั้น... ขอบคุณที่มาสตรีมนะคับ<br>
+        ขอบคุณที่มาสตรีมนะคับ 🤍🐾
+    </p>
+</div>
+
+
+<audio id="click-sound" src="https://drive.google.com/uc?export=download&id=1z2W66BDqPKynsChOljXWfUzpSvuNxExI"></audio>
+<audio id="bg-music" src="https://drive.google.com/uc?export=download&id=1DuL56LcHTZdeTvIsIOGgHJO-EPkWnr68" loop autoplay></audio>
+
+<script>
+const terminal = document.getElementById("terminal");
+const splash = document.getElementById("splash");
+const startBtn = document.getElementById("start-btn");
+const continueBtn = document.getElementById("continue-btn");
+const hiddenBtn = document.getElementById("hidden-btn");
+const hiddenMessage = document.getElementById("hidden-message");
+const statsSection = document.getElementById("stats-section");
+
+// Typing effect
+function type(text, speed=60) {
+    return new Promise(resolve => {
+        let i = 0;
+        let interval = setInterval(() => {
+            terminal.textContent += text.charAt(i);
+            i++;
+            if (i === text.length) {
+                clearInterval(interval);
+                resolve();
+            }
+        }, speed);
+    });
+}
+
+// Paw spawn
+function spawnPaw() {
+    const paw = document.createElement("div");
+    paw.className = "paw";
+    paw.textContent = "🐾";
+    paw.style.left = Math.random() * 100 + "vw";
+    paw.style.top = "100vh";
+    document.body.appendChild(paw);
+    setTimeout(() => paw.remove(), 5000);
+}
+setInterval(spawnPaw, 1200);
+
+// Heart spawn for hidden message
+function spawnHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.textContent = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "100vh";
+    heart.style.fontSize = (Math.random()*20+16)+"px";
+    heart.style.opacity = 0.7;
+    document.body.appendChild(heart);
+    
+    let top = 100;
+    const interval = setInterval(() => {
+        top -= 2;
+        heart.style.top = top + "vh";
+        if(top < -10) {
+            clearInterval(interval);
+            heart.remove();
+        }
+    }, 40);
+}
+
+// Play click sound
+function playClick() {
+    const click = document.getElementById("click-sound");
+    click.currentTime = 0;
+    click.play();
+}
+
+// Start button
+startBtn.onclick = async () => {
+    playClick();
+    startBtn.classList.add("hidden");
+    splash.classList.add("hidden");
+    terminal.classList.remove("hidden");
+    terminal.textContent = "";
+
+    await type("> Decrypting...\n");
+    await type("> Running PuppyProtocol.exe...\n");
+    await type("> Access Granted.\n\n");
+
+    await type("HOOTS LIAM — LEVEL UP! 🤍\n\n");
+    await type("🎉 Streaming Level: 365\n");
+    await type("🐾 Puppy Good Boy Points: +1000\n");
+    await type("🤍 Community Happiness Boost: +9999\n");
+    await type("💬 Chat Love Multiplier: x22.22\n\n");
+
+    await type("> Special Message from kpim ♡\n\n");
+
+    continueBtn.classList.remove("hidden");
+};
+
+// Continue button
+continueBtn.onclick = async () => {
+    playClick();
+    continueBtn.classList.add("hidden");
+    
+    terminal.textContent = "";   // clear previous text
+    terminal.classList.remove("hidden"); // make sure terminal is visible
+
+    // Type heartfelt message
+    await type("Thank you for being here, for streaming, for creating a space full of warmth and laughter.\n");
+    await type("Your streams have made the year brighter, softer, and so much more fun.\n");
+    await type("Happy 1 Year Anniversary, Hoots Liam. 🤍\n");
+
+    // Show stats and hidden button after typing
+    statsSection.classList.remove("hidden");
+    hiddenBtn.classList.remove("hidden");
+};
+
+// Hidden message button
+hiddenBtn.onclick = () => {
+    playClick();
+    hiddenBtn.classList.add("hidden");
+    terminal.classList.add("hidden");
+    statsSection.classList.add("hidden");
+    hiddenMessage.classList.remove("hidden");
+
+    // Spawn hearts confetti
+    const heartInterval = setInterval(spawnHeart, 200);
+    setTimeout(() => clearInterval(heartInterval), 6000);
+};
+</script>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hoots Liam — 1 Year Anniversary</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+<style>
+    /* Gradient background animation */
+    body {
+        background: linear-gradient(120deg, #fdf8ff, #fff0f8);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        font-family: "Courier New", monospace;
+        color: #4d2d52;
+        text-align: center;
+        padding-top: 80px;
+        overflow-x: hidden;
+    }
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .hidden { display: none; }
+
+    button {
+        padding: 12px 28px;
+        border: none;
+        border-radius: 14px;
+        font-size: 16px;
+        cursor: pointer;
+        color: white;
+        transition: transform 0.1s;
+        margin-top: 20px;
+    }
+    button:hover { transform: scale(1.05); }
+
+    #start-btn, #continue-btn, #hidden-btn { background: #ffb7d5; }
+
+    #terminal {
+        width: 85%;
+        max-width: 600px;
+        margin: 20px auto;
+        background: #fff3fa;
+        border-radius: 16px;
+        padding: 25px;
+        text-align: left;
+        min-height: 180px;
+        white-space: pre-wrap;
+        line-height: 1.4em;
+        border: 2px solid #ffcbe6;
+        position: relative;
+    }
+
+    /* Terminal blinking cursor */
+    #terminal::after {
+        content: "|";
+        animation: blink 1s infinite;
+        display: inline-block;
+        margin-left: 2px;
+    }
+    @keyframes blink {
+        0%,50%,100% {opacity:1;}
+        25%,75% {opacity:0;}
+    }
+
+    #hidden-message {
+        font-family: 'Kanit', sans-serif;
+        background: #fff6fb;
+        border-radius: 16px;
+        padding: 30px;
+        margin: 30px auto;
+        max-width: 600px;
+        color: #4d2d52;
+        position: relative;
+    }
+    #hidden-message h1 { color: #ff8ecf; font-size: 28px; }
+    #hidden-message p { font-size: 18px; line-height: 1.6em; }
+
+    .paw, .heart {
+        position: absolute;
+        font-size: 24px;
+        opacity: 0.3;
+        animation: floatUp 5s infinite;
+        pointer-events: none;
+    }
+    @keyframes floatUp {
+        from { transform: translateY(0); opacity: 0.4; }
+        to { transform: translateY(-180px); opacity: 0; }
+    }
+    
+    .stats-container {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 30px auto;
+        max-width: 700px;
+    }
+    
+    .stat-card {
+        background: linear-gradient(135deg, #fff 0%, #ffe8f5 100%);
+        border: 2px solid #ffcbe6;
+        border-radius: 16px;
+        padding: 20px;
+        min-width: 150px;
+        box-shadow: 0 4px 15px rgba(255, 182, 213, 0.2);
+        transition: transform 0.3s ease;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 20px rgba(255, 182, 213, 0.3);
+    }
+    
+    .stat-card .number {
+        font-size: 32px;
+        font-weight: bold;
+        color: #ff8ecf;
+        font-family: 'Kanit', sans-serif;
+    }
+    
+    .stat-card .label {
+        font-size: 14px;
+        color: #4d2d52;
+        margin-top: 5px;
+    }
+</style>
+</head>
+<body>
+
+<h1 id="splash">♡ Celebrating 1 Year of Hoots Liam ♡<br>loading…</h1>
+
+<button id="start-btn">Press to Reveal 💗</button>
+
+<div id="terminal" class="hidden"></div>
+
+<button id="continue-btn" class="hidden">💗 Continue 💗</button>
+
+<div id="stats-section" class="hidden">
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="number" data-target="365">0</div>
+            <div class="label">Days Since We Met</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">∞</div>
+            <div class="label">Smiles Created</div>
+        </div>
+        <div class="stat-card">
+            <div class="number">100%</div>
+            <div class="label">Good Boy</div>
+        </div>
+    </div>
+</div>
+
+<button id="hidden-btn" class="hidden">💗 Continue to Secret Message 💗</button>
+
+<div id="hidden-message" class="hidden">
+    <h1>💗 จดหมายถึงเด็กหลังจอ 💗</h1>
+    <p>
+        ขอบคุณที่ appreciate การมีอยู่ของคนดูขนาดนี้นะ<br>
+        ในวันที่เหนื่อย ยังคงเปิดดูสตรีมเราแล้วเอนจอยได้เสมอ<br>
+        แค่เราเป็นตัวเองอย่างในตอนนี้ ทุกคนตรงนี้อยู่เพราะมายเซทเราอยู่แล้ว<br>
+        ในวันที่เหนื่อยก็แค่พักนะ ยังมีคำอวยพร ความหวังดีจากคนตรงนี้ให้ตลอด<br>
+        สตรีมเมอร์คนโปรดไม่ใช่ใครก็ได้ แต่เราเป็นอยู่นะ :)<br><br>
+        ถ้าเราไม่ใช่สตรีมเมอร์ นี่ไม่ใช่คนดูแล้วเราจะเจอกันได้ไง<br>
+        เพราะงั้น... ขอบคุณที่มาสตรีมนะคับ<br>
+        ขอบคุณที่มาสตรีมนะคับ 🤍🐾
+    </p>
+</div>
+
+<!-- Audio -->
+<audio id="click-sound" src="https://drive.google.com/uc?export=download&id=1z2W66BDqPKynsChOljXWfUzpSvuNxExI"></audio>
+<audio id="bg-music" src="https://drive.google.com/uc?export=download&id=1DuL56LcHTZdeTvIsGOgHJO-EPkWnr68" loop autoplay></audio>
+
+<script>
+const terminal = document.getElementById("terminal");
+const splash = document.getElementById("splash");
+const startBtn = document.getElementById("start-btn");
+const continueBtn = document.getElementById("continue-btn");
+const hiddenBtn = document.getElementById("hidden-btn");
+const hiddenMessage = document.getElementById("hidden-message");
+const statsSection = document.getElementById("stats-section");
+
+// Typing effect
+function type(text, speed=60) {
+    return new Promise(resolve => {
+        let i = 0;
+        let interval = setInterval(() => {
+            terminal.textContent += text.charAt(i);
+            i++;
+            if (i === text.length) {
+                clearInterval(interval);
+                resolve();
+            }
+        }, speed);
+    });
+}
+
+// Paw spawn
+function spawnPaw() {
+    const paw = document.createElement("div");
+    paw.className = "paw";
+    paw.textContent = "🐾";
+    paw.style.left = Math.random() * 100 + "vw";
+    paw.style.top = "100vh";
+    document.body.appendChild(paw);
+    setTimeout(() => paw.remove(), 5000);
+}
+setInterval(spawnPaw, 1200);
+
+// Heart spawn for hidden message
+function spawnHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.textContent = "💗";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "100vh";
+    heart.style.fontSize = (Math.random()*20+16)+"px";
+    heart.style.opacity = 0.7;
+    document.body.appendChild(heart);
+    
+    let top = 100;
+    const interval = setInterval(() => {
+        top -= 2;
+        heart.style.top = top + "vh";
+        if(top < -10) {
+            clearInterval(interval);
+            heart.remove();
+        }
+    }, 40);
+}
+
+// Play click sound
+function playClick() {
+    const click = document.getElementById("click-sound");
+    click.currentTime = 0;
+    click.play();
+}
+
+// Animate only "Days Since We Met"
+function animateStats() {
+    const daysCard = document.querySelector('.stat-card .number[data-target="365"]');
+    let count = 0;
+    const target = 365;
+    const interval = setInterval(() => {
+        count++;
+        if(count > target) count = target;
+        daysCard.textContent = count;
+        if(count === target) clearInterval(interval);
+    }, 10);
+}
+
+// Start button
+startBtn.onclick = async () => {
+    playClick();
+    startBtn.classList.add("hidden");
+    splash.classList.add("hidden");
+    terminal.classList.remove("hidden");
+    terminal.textContent = "";
+
+    await type("> Decrypting...\n");
+    await type("> Running PuppyProtocol.exe...\n");
+    await type("> Access Granted.\n\n");
+
+    await type("HOOTS LIAM — LEVEL UP! 🤍\n\n");
+    await type("🎉 Streaming Level: 365\n");
+    await type("🐾 Puppy Good Boy Points: +1000\n");
+    await type("🤍 Community Happiness Boost: +9999\n");
+    await type("💬 Chat Love Multiplier: x22.22\n\n");
+
+    await type("> Special Message from kpim ♡\n\n");
+
+    continueBtn.classList.remove("hidden");
+};
+
+// Continue button
+continueBtn.onclick = async () => {
+    playClick();
+    continueBtn.classList.add("hidden");
+    
+    terminal.textContent = "";
+    terminal.classList.remove("hidden");
+
+    await type("Thank you for being here, for streaming, for creating a space full of warmth and laughter.\n");
+    await type("Your streams have made the year brighter, softer, and so much more fun.\n");
+    await type("Happy 1 Year Anniversary, Hoots Liam. 🤍\n");
+
+    statsSection.classList.remove("hidden");
+    animateStats();
+    hiddenBtn.classList.remove("hidden");
+};
+
+// Hidden message button
+hiddenBtn.onclick = () => {
+    playClick();
+    hiddenBtn.classList.add("hidden");
+    terminal.classList.add("hidden");
+    statsSection.classList.add("hidden");
+    hiddenMessage.classList.remove("hidden");
+
+    const heartInterval = setInterval(spawnHeart, 200);
+    setTimeout(() => clearInterval(heartInterval), 6000);
+};
+</script>
+
+</body>
+</html>
